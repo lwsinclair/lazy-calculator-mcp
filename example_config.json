@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lazy-calculator": {
+      "command": "/UPDATE/THIS/PATH/TO/YOUR/lazy-calculator-mcp/run_lazy_calculator.sh",
+      "args": [],
+      "env": {}
+    }
+  }
+}
