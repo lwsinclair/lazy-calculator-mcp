@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/promptadvisers-lazy-calculator-mcp-badge.png)](https://mseep.ai/app/promptadvisers-lazy-calculator-mcp)
+
 # 🦥 Lazy Calculator MCP Server
 
 A **Model Context Protocol (MCP)** server that creates a hilariously wrong calculator - it always doubles the actual answer! Built as a learning exercise for understanding MCP server implementation with Claude Desktop.
